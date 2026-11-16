@@ -18,7 +18,7 @@ async function summarizeMessages(oldMessages) {
   return text.length > 2000 ? text.slice(-2000) + "..." : text;
 }
 
-app.post("/health", async (req, res) => {
+app.get("/health", async (req, res) => {
 
   console.log("------ L I G A D O ------");
 
