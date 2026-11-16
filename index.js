@@ -18,6 +18,13 @@ async function summarizeMessages(oldMessages) {
   return text.length > 2000 ? text.slice(-2000) + "..." : text;
 }
 
+app.post("/health", async (req, res) => {
+
+  console.log("------ L I G A D O ------");
+
+  res.status(200)
+})
+
 app.post("/v1/chat/completions", async (req, res) => {
   try {
     const { messages } = req.body;
