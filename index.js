@@ -50,7 +50,7 @@ app.post("/v1/chat/completions", async (req, res) => {
       max_tokens: 16384, 
       temperature: 0.5,
       top_p: 0.95,
-      chat_template_kwargs: {"enable_thinking":true}
+      //chat_template_kwargs: {"enable_thinking":true}
     };
 
     // Pega a resposta da NVIDIA
